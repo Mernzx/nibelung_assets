@@ -1,0 +1,2 @@
+# nibelung_assets
+assets
